@@ -1,0 +1,201 @@
+[
+    {
+        "commodity_flows": [
+            {
+                "commodity": "crude oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "natural gas",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "fertilizer-related products",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "agricultural products",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "gas",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "liquefied natural gas",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "crude oil",
+                "major_exporters": [
+                    "Saudi Arabia",
+                    "United Arab Emirates",
+                    "Kuwait",
+                    "Qatar",
+                    "Iraq",
+                    "Bahrain",
+                    "Iran"
+                ],
+                "major_importers": [
+                    "China",
+                    "India"
+                ]
+            },
+            {
+                "commodity": "LNG",
+                "major_exporters": [
+                    "Qatar",
+                    "United Arab Emirates"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "liquefied natural gas (LNG)",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [
+                    "Saudi Arabia",
+                    "UAE",
+                    "Kuwait",
+                    "Qatar",
+                    "Iraq"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "South Korea",
+                    "India",
+                    "China",
+                    "European Union",
+                    "Thailand",
+                    "Singapore",
+                    "Philippines",
+                    "United States",
+                    "Australia"
+                ]
+            }
+        ],
+        "industries_affected": [
+            "semiconductors",
+            "shipbuilding",
+            "petrochemicals",
+            "automobiles"
+        ],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "gas",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "fertilizers",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [
+            "energy markets",
+            "maritime transport",
+            "global supply chains"
+        ],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

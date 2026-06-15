@@ -1,0 +1,116 @@
+[
+    {
+        "commodity_flows": [],
+        "industries_affected": [
+            "fishing",
+            "traditional textile manufacturing"
+        ],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "oil",
+                "major_exporters": [
+                    "Masirah Oil Limited"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "petroleum & minerals",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "Oman"
+                ]
+            },
+            {
+                "commodity": "engineering & machinery",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "Oman"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "FROZEN HORSE MACKEREL",
+                "major_exporters": [],
+                "major_importers": [
+                    "OMAN"
+                ]
+            },
+            {
+                "commodity": "FROZEN HERRING FISH",
+                "major_exporters": [],
+                "major_importers": [
+                    "OMAN"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [
+            "fishing",
+            "traditional textile manufacturing"
+        ],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

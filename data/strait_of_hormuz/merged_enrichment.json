@@ -1,0 +1,96 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "crude oil",
+            "major_exporters": [
+                "Bahrain",
+                "Iran",
+                "Iraq",
+                "Kuwait",
+                "Qatar",
+                "Saudi Arabia",
+                "United Arab Emirates"
+            ],
+            "major_importers": [
+                "China",
+                "India"
+            ]
+        },
+        {
+            "commodity": "natural gas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "fertilizer-related products",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "agricultural products",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "oil",
+            "major_exporters": [
+                "Iraq",
+                "Kuwait",
+                "Qatar",
+                "Saudi Arabia",
+                "UAE"
+            ],
+            "major_importers": [
+                "Australia",
+                "China",
+                "European Union",
+                "India",
+                "Japan",
+                "Philippines",
+                "Singapore",
+                "South Korea",
+                "Thailand",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "gas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied natural gas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "LNG",
+            "major_exporters": [
+                "Qatar",
+                "United Arab Emirates"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied natural gas (LNG)",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "fertilizers",
+            "major_exporters": [],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [
+        "automobiles",
+        "energy markets",
+        "global supply chains",
+        "maritime transport",
+        "petrochemicals",
+        "semiconductors",
+        "shipbuilding"
+    ],
+    "importance_score": 0,
+    "trade_role": ""
+}

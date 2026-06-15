@@ -1,0 +1,49 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "oil",
+            "major_exporters": [
+                "Masirah Oil Limited"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "petroleum & minerals",
+            "major_exporters": [
+                "India"
+            ],
+            "major_importers": [
+                "Oman"
+            ]
+        },
+        {
+            "commodity": "engineering & machinery",
+            "major_exporters": [
+                "India"
+            ],
+            "major_importers": [
+                "Oman"
+            ]
+        },
+        {
+            "commodity": "FROZEN HORSE MACKEREL",
+            "major_exporters": [],
+            "major_importers": [
+                "OMAN"
+            ]
+        },
+        {
+            "commodity": "FROZEN HERRING FISH",
+            "major_exporters": [],
+            "major_importers": [
+                "OMAN"
+            ]
+        }
+    ],
+    "industries_affected": [
+        "fishing",
+        "traditional textile manufacturing"
+    ],
+    "importance_score": 0,
+    "trade_role": ""
+}
