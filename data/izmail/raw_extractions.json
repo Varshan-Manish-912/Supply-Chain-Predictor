@@ -1,0 +1,311 @@
+[
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "general bulk goods",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "oil products",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "liquefied natural gas (LNG)",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "vegetable oil",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "liquefied gas",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "Glass and glassware",
+                "major_exporters": [
+                    "Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "Iron or steel articles",
+                "major_exporters": [
+                    "Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "Electrical machinery and equipment",
+                "major_exporters": [
+                    "Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "Paper and paperboard",
+                "major_exporters": [
+                    "Izmail"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "iron",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Germany",
+                    "Poland",
+                    "Romania",
+                    "Croatia",
+                    "Netherlands",
+                    "Bulgaria"
+                ]
+            },
+            {
+                "commodity": "steel",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Germany",
+                    "Poland",
+                    "Romania",
+                    "Croatia",
+                    "Netherlands",
+                    "Bulgaria"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "general bulk goods",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "oil products",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "liquefied natural gas (LNG)",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "vegetable oil",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "liquefied gas",
+                "major_exporters": [
+                    "Port of Izmail"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "crude oil",
+                "major_exporters": [],
+                "major_importers": [
+                    "Germany",
+                    "China",
+                    "United States",
+                    "Japan",
+                    "Vietnam",
+                    "South Korea",
+                    "United Kingdom",
+                    "India",
+                    "Netherlands",
+                    "Ireland",
+                    "Italy",
+                    "France",
+                    "Brazil",
+                    "Singapore",
+                    "Switzerland",
+                    "Thailand",
+                    "Malaysia",
+                    "Belgium",
+                    "Australia",
+                    "Spain",
+                    "Indonesia",
+                    "Israel",
+                    "Colombia",
+                    "Chile",
+                    "Hong Kong",
+                    "Saudi Arabia",
+                    "Philippines",
+                    "Poland"
+                ]
+            },
+            {
+                "commodity": "LNG",
+                "major_exporters": [],
+                "major_importers": [
+                    "Germany",
+                    "China",
+                    "United States",
+                    "Japan",
+                    "Vietnam",
+                    "South Korea",
+                    "United Kingdom",
+                    "India",
+                    "Netherlands",
+                    "Ireland",
+                    "Italy",
+                    "France",
+                    "Brazil",
+                    "Singapore",
+                    "Switzerland",
+                    "Thailand",
+                    "Malaysia",
+                    "Belgium",
+                    "Australia",
+                    "Spain",
+                    "Indonesia",
+                    "Israel",
+                    "Colombia",
+                    "Chile",
+                    "Hong Kong",
+                    "Saudi Arabia",
+                    "Philippines",
+                    "Poland"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "izmail",
+                "major_exporters": [
+                    "China"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

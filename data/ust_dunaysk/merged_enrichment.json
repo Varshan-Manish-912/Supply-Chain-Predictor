@@ -1,0 +1,37 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "cargo",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "grain",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "35 countries"
+            ]
+        },
+        {
+            "commodity": "raw materials",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "metal products",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

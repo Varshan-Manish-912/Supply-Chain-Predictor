@@ -1,0 +1,263 @@
+[
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "gravel",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "wood pellets",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "automobiles",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "general cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "metal",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "crude oil",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "LPG",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "heating oils",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "fertilisers",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "ore",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "lumber",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "forest products",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "fish",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "metals",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "ores",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "chemical cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "scrap metal",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "oil products",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "timber",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "reefer cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "grains",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "foodstuff",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "cotton",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "machinery",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "chemicals",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "fish",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "PETROLEUM OILS AND OILS OBTAINED FROM BITUMINOUS MINERALS, OTHER THAN CRUDE; PREPARATIONS NOT ELSEWHERE SPECIFIED OR INCLUDED",
+                "major_exporters": [
+                    "Kronstadt"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "Valve Temperature Control System",
+                "major_exporters": [],
+                "major_importers": [
+                    "Engineering Center Kronstadt Jsc"
+                ]
+            },
+            {
+                "commodity": "8481309108",
+                "major_exporters": [],
+                "major_importers": [
+                    "Engineering Center Kronstadt Jsc"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "ACTIVATED CARBON",
+                "major_exporters": [],
+                "major_importers": [
+                    "Russia"
+                ]
+            },
+            {
+                "commodity": "ACTIVATED NATURAL MINERAL PRODUCTS",
+                "major_exporters": [],
+                "major_importers": [
+                    "Russia"
+                ]
+            },
+            {
+                "commodity": "ANIMAL BLACK, INCLUDING SPENT ANIMAL BLACK",
+                "major_exporters": [],
+                "major_importers": [
+                    "Russia"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

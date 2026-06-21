@@ -1,49 +1,30 @@
 {
     "commodity_flows": [
         {
-            "commodity": "oil",
+            "commodity": "crude oil",
             "major_exporters": [
-                "Masirah Oil Limited"
+                "Oman"
             ],
             "major_importers": []
         },
         {
-            "commodity": "petroleum & minerals",
+            "commodity": "oil",
             "major_exporters": [
-                "India"
+                "Masirah Oil Ltd"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "VEHICLES, GT 2.5 TON CAPACITY (MIL TRUCK) MOD EL NO.: M984A4 TCN NOS.: TRLRS/SEMI-TRLRS NOT GT 2.5 TON CAP SPEC CAR MODEL: PU-80...",
+            "major_exporters": [
+                "Masirah Oman"
             ],
             "major_importers": [
-                "Oman"
-            ]
-        },
-        {
-            "commodity": "engineering & machinery",
-            "major_exporters": [
-                "India"
-            ],
-            "major_importers": [
-                "Oman"
-            ]
-        },
-        {
-            "commodity": "FROZEN HORSE MACKEREL",
-            "major_exporters": [],
-            "major_importers": [
-                "OMAN"
-            ]
-        },
-        {
-            "commodity": "FROZEN HERRING FISH",
-            "major_exporters": [],
-            "major_importers": [
-                "OMAN"
+                "JACKSONVILLE, FLORIDA"
             ]
         }
     ],
-    "industries_affected": [
-        "fishing",
-        "traditional textile manufacturing"
-    ],
+    "industries_affected": [],
     "importance_score": 0,
     "trade_role": ""
 }

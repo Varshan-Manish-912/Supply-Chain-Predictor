@@ -1,0 +1,194 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "grain",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "coal",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "general bulk goods",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "containers",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "oil products",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied natural gas (LNG)",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "vegetable oil",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied gas",
+            "major_exporters": [
+                "Port of Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Glass and glassware",
+            "major_exporters": [
+                "Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Iron or steel articles",
+            "major_exporters": [
+                "Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Electrical machinery and equipment",
+            "major_exporters": [
+                "Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Paper and paperboard",
+            "major_exporters": [
+                "Izmail"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "iron",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Bulgaria",
+                "Croatia",
+                "Germany",
+                "Netherlands",
+                "Poland",
+                "Romania"
+            ]
+        },
+        {
+            "commodity": "steel",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Bulgaria",
+                "Croatia",
+                "Germany",
+                "Netherlands",
+                "Poland",
+                "Romania"
+            ]
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "LNG",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "izmail",
+            "major_exporters": [
+                "China"
+            ],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

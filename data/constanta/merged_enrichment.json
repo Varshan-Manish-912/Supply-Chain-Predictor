@@ -1,0 +1,206 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "wheat",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Singapore",
+                "Thailand",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "corn",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Singapore",
+                "Thailand",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "rapeseed",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Singapore",
+                "Thailand",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "sunflower oil",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "Singapore",
+                "Thailand",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "diesel",
+            "major_exporters": [
+                "Poland",
+                "Romania"
+            ],
+            "major_importers": [
+                "Port of Constan\u021ba",
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "fuel oil",
+            "major_exporters": [
+                "Poland",
+                "Romania"
+            ],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Port of Constan\u021ba",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "gas",
+            "major_exporters": [],
+            "major_importers": [
+                "Port of Constan\u021ba"
+            ]
+        },
+        {
+            "commodity": "refined products",
+            "major_exporters": [
+                "Port of Constan\u021ba"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "chemical products",
+            "major_exporters": [
+                "Port of Constan\u021ba"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Oil seeds and grains",
+            "major_exporters": [
+                "Brazil"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Animal products (miscellaneous)",
+            "major_exporters": [
+                "Brazil"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Coffee, tea, spices",
+            "major_exporters": [
+                "Brazil"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Vegetable and fruit preparations",
+            "major_exporters": [
+                "Brazil"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Machinery and mechanical appliances",
+            "major_exporters": [
+                "Brazil"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "rice",
+            "major_exporters": [
+                "Pakistan"
+            ],
+            "major_importers": [
+                "Constanta, Romania"
+            ]
+        },
+        {
+            "commodity": "LNG",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

@@ -1,0 +1,480 @@
+[
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "corn",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "wheat",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "sunflower oil",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "rapeseed",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "soybean",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "wheat",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Singapore",
+                    "Thailand",
+                    "Vietnam"
+                ]
+            },
+            {
+                "commodity": "corn",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Singapore",
+                    "Thailand",
+                    "Vietnam"
+                ]
+            },
+            {
+                "commodity": "rapeseed",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Singapore",
+                    "Thailand",
+                    "Vietnam"
+                ]
+            },
+            {
+                "commodity": "sunflower oil",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "Singapore",
+                    "Thailand",
+                    "Vietnam"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "Power",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "Gas",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "Carbon",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "Green Certificate",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "mineral fuels (refined / unrefined)",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "gold (finished gold ware / gold metal)",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "electronics",
+                "major_exporters": [],
+                "major_importers": [
+                    "China",
+                    "United States",
+                    "Russia",
+                    "Iraq",
+                    "Indonesia"
+                ]
+            },
+            {
+                "commodity": "crude oil",
+                "major_exporters": [
+                    "Russia",
+                    "Saudi Arabia",
+                    "Iraq",
+                    "Indonesia"
+                ],
+                "major_importers": [
+                    "India"
+                ]
+            },
+            {
+                "commodity": "machinery",
+                "major_exporters": [],
+                "major_importers": [
+                    "China",
+                    "Russia",
+                    "United Arab Emirates"
+                ]
+            },
+            {
+                "commodity": "pharmaceuticals",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "China",
+                    "Russia",
+                    "United Arab Emirates",
+                    "Switzerland",
+                    "South Korea"
+                ]
+            },
+            {
+                "commodity": "textiles",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "China",
+                    "United Arab Emirates",
+                    "South Korea"
+                ]
+            },
+            {
+                "commodity": "gold",
+                "major_exporters": [
+                    "Switzerland",
+                    "United Arab Emirates"
+                ],
+                "major_importers": [
+                    "India"
+                ]
+            },
+            {
+                "commodity": "iron ore",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "petroleum products",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "Indonesia"
+                ]
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [
+                    "Indonesia"
+                ],
+                "major_importers": [
+                    "India"
+                ]
+            },
+            {
+                "commodity": "palm oil",
+                "major_exporters": [
+                    "Indonesia"
+                ],
+                "major_importers": [
+                    "India"
+                ]
+            },
+            {
+                "commodity": "chemicals",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "China",
+                    "Russia"
+                ]
+            },
+            {
+                "commodity": "marine products",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "cotton",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "organic chemicals",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "fertilizers",
+                "major_exporters": [],
+                "major_importers": [
+                    "Russia"
+                ]
+            },
+            {
+                "commodity": "gems",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "United States",
+                    "Switzerland"
+                ]
+            },
+            {
+                "commodity": "aircraft",
+                "major_exporters": [],
+                "major_importers": [
+                    "United States"
+                ]
+            },
+            {
+                "commodity": "rice",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "Saudi Arabia"
+                ]
+            },
+            {
+                "commodity": "meat products",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "Iraq"
+                ]
+            },
+            {
+                "commodity": "luxury watches",
+                "major_exporters": [],
+                "major_importers": [
+                    "Switzerland"
+                ]
+            },
+            {
+                "commodity": "refined petroleum",
+                "major_exporters": [
+                    "Singapore"
+                ],
+                "major_importers": [
+                    "India"
+                ]
+            },
+            {
+                "commodity": "electronics and gold",
+                "major_exporters": [
+                    "Singapore"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "shrimp",
+                "major_exporters": [
+                    "India"
+                ],
+                "major_importers": [
+                    "South Korea"
+                ]
+            },
+            {
+                "commodity": "pharmaceutical APIs",
+                "major_exporters": [],
+                "major_importers": [
+                    "China"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "PLANT HIRE (SCISSOR LIFT)",
+                "major_exporters": [],
+                "major_importers": [
+                    "TANZANIA"
+                ]
+            },
+            {
+                "commodity": "PRINTER",
+                "major_exporters": [],
+                "major_importers": [
+                    "TANZANIA"
+                ]
+            },
+            {
+                "commodity": "HARDWARE (PEDLLOR PUMP F80/160B)",
+                "major_exporters": [],
+                "major_importers": [
+                    "TANZANIA"
+                ]
+            },
+            {
+                "commodity": "BUILDING MATERIAL (PVC PIPE AND FITTING)",
+                "major_exporters": [],
+                "major_importers": [
+                    "TANZANIA"
+                ]
+            },
+            {
+                "commodity": "QCT1250 (DESKTOP)",
+                "major_exporters": [],
+                "major_importers": [
+                    "TANZANIA"
+                ]
+            },
+            {
+                "commodity": "PIPES FITTINGS",
+                "major_exporters": [
+                    "TANZANIA"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "FITTINGS",
+                "major_exporters": [
+                    "TANZANIA"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "TAPE",
+                "major_exporters": [
+                    "TANZANIA"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "PUMP",
+                "major_exporters": [
+                    "TANZANIA"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "FILTER",
+                "major_exporters": [
+                    "TANZANIA"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "SYSTEM HARDWARE MACHINE VISION SYSTEM HARDWARE",
+                "major_exporters": [],
+                "major_importers": [
+                    "RENI ANALYTICS INC."
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

@@ -1,7 +1,7 @@
 import os
 import json
 
-from qwen_enrichment import (
+from trade.qwen_enrichment import (
     extract_json_from_context,
     merge_jsons_python,
     normalize_json

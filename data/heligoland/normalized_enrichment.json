@@ -1,0 +1,358 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "whitefish",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "petroleum products",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "beverages, spirits & vinegar",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "sugar & sugar confectionery",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "fish & crustaceans",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "gold & precious metals",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "cereal/milk preparations",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "wood & articles of wood",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "meat/seafood preparations",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "electrical machinery",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "apparel, not knit",
+            "major_exporters": [
+                "Fiji"
+            ],
+            "major_importers": [
+                "American Samoa",
+                "Australia",
+                "China",
+                "Kiribati",
+                "Netherlands",
+                "New Zealand",
+                "Samoa",
+                "Tonga",
+                "United States",
+                "Vanuatu"
+            ]
+        },
+        {
+            "commodity": "cars",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "automobile parts or accessories",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "medication mixes in dosage",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        },
+        {
+            "commodity": "blood fractions including antisera",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "electrical machinery, equipment",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "machinery including computers",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "vehicles",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "mineral fuels including oil",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "pharmaceuticals",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "optical, technical, medical apparatus",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "plastics, plastic articles",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "organic chemicals",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "gems, precious metals",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "articles of iron or steel",
+            "major_exporters": [],
+            "major_importers": [
+                "Germany"
+            ]
+        },
+        {
+            "commodity": "LNG",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia",
+                "Belgium",
+                "Brazil",
+                "Chile",
+                "China",
+                "Colombia",
+                "France",
+                "Germany",
+                "Hong Kong",
+                "India",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Japan",
+                "Malaysia",
+                "Netherlands",
+                "Philippines",
+                "Poland",
+                "Saudi Arabia",
+                "Singapore",
+                "South Korea",
+                "Spain",
+                "Switzerland",
+                "Thailand",
+                "United Kingdom",
+                "United States",
+                "Vietnam"
+            ]
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

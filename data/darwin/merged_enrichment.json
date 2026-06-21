@@ -1,0 +1,128 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "zinc and lead concentrate",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "LNG",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "containers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "livestock and fodder",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "iron ore",
+            "major_exporters": [
+                "Australia"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "coal",
+            "major_exporters": [
+                "Australia"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "natural gas",
+            "major_exporters": [
+                "Australia"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "agricultural products",
+            "major_exporters": [
+                "Australia"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "petroleum products",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia"
+            ]
+        },
+        {
+            "commodity": "electronics",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia"
+            ]
+        },
+        {
+            "commodity": "machinery",
+            "major_exporters": [],
+            "major_importers": [
+                "Australia"
+            ]
+        },
+        {
+            "commodity": "petroleum and petroleum-related products",
+            "major_exporters": [],
+            "major_importers": [
+                "Northern Territory"
+            ]
+        },
+        {
+            "commodity": "confidential items",
+            "major_exporters": [],
+            "major_importers": [
+                "Northern Territory"
+            ]
+        },
+        {
+            "commodity": "transport equipment",
+            "major_exporters": [],
+            "major_importers": [
+                "Northern Territory"
+            ]
+        },
+        {
+            "commodity": "inorganic chemicals",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "dry bulk",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "head livestock",
+            "major_exporters": [],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [
+        "Cruise industry",
+        "Offshore oil and gas",
+        "Resources sector",
+        "agribusiness",
+        "creative industries",
+        "education",
+        "health",
+        "land management",
+        "manufacturing",
+        "mining",
+        "mining equipment technology and services (METS)",
+        "oil and gas infrastructure",
+        "renewable energy",
+        "resources",
+        "space and defence"
+    ],
+    "importance_score": 0,
+    "trade_role": "Australia\u2019s \u2018northern gateway\u2019 for Australasian trade"
+}

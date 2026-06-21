@@ -1,0 +1,154 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "agricultural products",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "grain",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "resin",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "coal",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "bananas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "Containerized cargo",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "Grains",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "Minerals and metals",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "Crude oil and fuels",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "Chemicals",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "refined petroleum products",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied natural gas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "containers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "dry bulk",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "chemical tankers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "liquefied gas carriers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "vehicle carriers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "refrigerated goods",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "general freight",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "hydrocarbon gas liquids",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "propane",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "ethane",
+            "major_exporters": [],
+            "major_importers": [
+                "China"
+            ]
+        },
+        {
+            "commodity": "soybeans",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "corn",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "electronics",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "clothing",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "manufactured products",
+            "major_exporters": [],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

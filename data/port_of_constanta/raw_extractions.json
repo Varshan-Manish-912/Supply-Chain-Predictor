@@ -1,0 +1,250 @@
+[
+    {
+        "commodity_flows": [
+            {
+                "commodity": "fertilizers",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "urea",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "iron ore",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania",
+                    "Bulgaria",
+                    "Serbia",
+                    "Hungary"
+                ]
+            },
+            {
+                "commodity": "bauxite",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania",
+                    "Bulgaria",
+                    "Serbia",
+                    "Hungary"
+                ]
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania",
+                    "Bulgaria",
+                    "Serbia",
+                    "Hungary"
+                ]
+            },
+            {
+                "commodity": "coke",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania",
+                    "Bulgaria",
+                    "Serbia",
+                    "Hungary"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Romania",
+                    "Ukraine",
+                    "Moldova",
+                    "Hungary",
+                    "Serbia"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "containerized imports",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania"
+                ]
+            },
+            {
+                "commodity": "petroleum products",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "bulk commodities",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "grain",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "minerals",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "petroleum",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "LNG",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "ro-ro",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "passengers",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "cargo",
+                "major_exporters": [
+                    "China"
+                ],
+                "major_importers": [
+                    "Romania",
+                    "Germany",
+                    "Italy"
+                ]
+            }
+        ],
+        "industries_affected": [
+            "automotive",
+            "industrial"
+        ],
+        "importance_score": 0,
+        "trade_role": "vital European gateway for trade with Asia"
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "liquid cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "dry cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "general cargo",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Romania",
+                    "Ukraine",
+                    "Moldova",
+                    "Hungary",
+                    "Serbia"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "containerized goods",
+                "major_exporters": [],
+                "major_importers": [
+                    "Romania"
+                ]
+            },
+            {
+                "commodity": "petroleum products",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "bulk commodities",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [
+            "automotive manufacturing",
+            "electronics assembly",
+            "IT services",
+            "agricultural processing",
+            "retail sectors"
+        ],
+        "importance_score": 0,
+        "trade_role": "EU's Black Sea Gateway and Eastern Corridor Hub"
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

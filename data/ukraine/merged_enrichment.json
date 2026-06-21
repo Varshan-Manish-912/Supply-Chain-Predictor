@@ -1,0 +1,176 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "ferrous and nonferrous metals",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "China",
+                "European Union",
+                "Germany",
+                "Poland",
+                "Spain",
+                "Turkey"
+            ]
+        },
+        {
+            "commodity": "fuel and petroleum products",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "China",
+                "European Union",
+                "Germany",
+                "Poland",
+                "Spain",
+                "Turkey"
+            ]
+        },
+        {
+            "commodity": "chemicals",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "China",
+                "European Union",
+                "Germany",
+                "Poland",
+                "Spain",
+                "Turkey",
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "machinery and transport equipment",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "China",
+                "European Union",
+                "Germany",
+                "Poland",
+                "Spain",
+                "Turkey"
+            ]
+        },
+        {
+            "commodity": "food products",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": [
+                "China",
+                "European Union",
+                "Germany",
+                "Poland",
+                "Spain",
+                "Turkey"
+            ]
+        },
+        {
+            "commodity": "energy",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "machinery and equipment",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "Corn",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Seed Oils",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Wheat",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Iron Ore",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Rapeseed",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Refined Petroleum",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "Cars",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "Explosive Ammunition",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "Packaged Medicaments",
+            "major_exporters": [],
+            "major_importers": [
+                "Ukraine"
+            ]
+        },
+        {
+            "commodity": "lithium",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "titanium",
+            "major_exporters": [
+                "Ukraine"
+            ],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [
+        "chemicals",
+        "coal",
+        "electric power",
+        "ferrous and nonferrous metals",
+        "food processing",
+        "machinery and transport equipment"
+    ],
+    "importance_score": 0,
+    "trade_role": ""
+}

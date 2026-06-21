@@ -2,18 +2,66 @@
     "commodity_flows": [
         {
             "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "natural gas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "sulphur",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "ammonia",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "agricultural products",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "LNG",
             "major_exporters": [
-                "Bahrain",
-                "Iran",
-                "Iraq",
-                "Kuwait",
                 "Qatar",
-                "Saudi Arabia",
-                "United Arab Emirates"
+                "UAE"
             ],
             "major_importers": [
+                "European Union",
+                "Japan",
+                "South Korea"
+            ]
+        },
+        {
+            "commodity": "fertilizers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [
+                "Africa",
+                "Brazil",
+                "Central Asia",
+                "Iraq",
+                "Kazakhstan",
+                "Kuwait",
+                "Qatar",
+                "Russia",
+                "Saudi Arabia",
+                "UAE",
+                "West Africa"
+            ],
+            "major_importers": [
+                "Asia",
                 "Australia",
                 "China",
+                "Europe",
                 "European Union",
                 "India",
                 "Japan",
@@ -30,38 +78,20 @@
             "major_importers": []
         },
         {
-            "commodity": "gas",
-            "major_exporters": [],
-            "major_importers": []
-        },
-        {
-            "commodity": "fertilizers",
-            "major_exporters": [],
-            "major_importers": []
-        },
-        {
-            "commodity": "agricultural products",
-            "major_exporters": [],
-            "major_importers": []
-        },
-        {
             "commodity": "LNG",
-            "major_exporters": [
-                "Qatar",
-                "United Arab Emirates"
-            ],
+            "major_exporters": [],
+            "major_importers": [
+                "Asia",
+                "Europe"
+            ]
+        },
+        {
+            "commodity": "petroleum products",
+            "major_exporters": [],
             "major_importers": []
         }
     ],
-    "industries_affected": [
-        "automobiles",
-        "energy markets",
-        "global supply chains",
-        "maritime transport",
-        "petrochemicals",
-        "semiconductors",
-        "shipbuilding"
-    ],
+    "industries_affected": [],
     "importance_score": 0,
     "trade_role": ""
 }

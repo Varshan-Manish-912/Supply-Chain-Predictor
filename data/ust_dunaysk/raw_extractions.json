@@ -1,0 +1,109 @@
+[
+    {
+        "commodity_flows": [
+            {
+                "commodity": "cargo",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "text": "The provided text appears to be a mix of code, possibly from a software or system log, and some random characters or symbols. It does not form a coherent message or contain any clear information that can be interpreted as a question or statement. If you have a specific query or need help with something related to the content, please provide more context or clarify your request."
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": [
+                    "35 countries"
+                ]
+            },
+            {
+                "commodity": "raw materials",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "metal products",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "cargo",
+                "major_exporters": [
+                    "Ukraine"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "grain_size": "medium",
+        "texture": "granular",
+        "color": "light brown",
+        "hardness": "moderate",
+        "luster": "dull",
+        "other_characteristics": "contains small inclusions"
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

@@ -1,0 +1,498 @@
+[
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "coal",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "grain",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "petroleum",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "general cargo",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "vehicles",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "iron ore",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "LNG",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "coal",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "wool",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "gold",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "agricultural goods",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "wine",
+                "major_exporters": [
+                    "Australia"
+                ],
+                "major_importers": [
+                    "Japan",
+                    "China",
+                    "the US",
+                    "South Korea",
+                    "New Zealand"
+                ]
+            },
+            {
+                "commodity": "crude oil",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "gypsum",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "chemicals",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "wood",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "construction material",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "transport equipment",
+                "major_exporters": [],
+                "major_importers": [
+                    "Brisbane port"
+                ]
+            },
+            {
+                "commodity": "vehicles",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "grains",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "automobile parts",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "ores",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "concentrates",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "wine",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "metals",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "iron goods",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "mineral sands",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "agro-based products",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "processed meat",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "fruits",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "soda ash",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "cement",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "tallow",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "manufactured goods",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "timber",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "petrol",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "fertilisers",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            },
+            {
+                "commodity": "paper",
+                "major_exporters": [],
+                "major_importers": [
+                    "Adelaide port"
+                ]
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "forestry products",
+                "major_exporters": [
+                    "Te Tauihu"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "seafood",
+                "major_exporters": [
+                    "Te Tauihu"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "pip fruit",
+                "major_exporters": [
+                    "Te Tauihu"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "wine",
+                "major_exporters": [
+                    "Te Tauihu"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "container",
+                "major_exporters": [],
+                "major_importers": [
+                    "Port of Brisbane"
+                ]
+            },
+            {
+                "commodity": "bulk grain",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "wheat",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "sorghum",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "chickpeas",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "refrigerated meat",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "bulk grain",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "refrigerated meat",
+                "major_exporters": [],
+                "major_importers": []
+            },
+            {
+                "commodity": "chickpeas",
+                "major_exporters": [],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    },
+    {
+        "error": "Invalid JSON: Unexpected end of JSON input"
+    },
+    {
+        "commodity_flows": [
+            {
+                "commodity": "containers",
+                "major_exporters": [],
+                "major_importers": [
+                    "Port of Brisbane"
+                ]
+            },
+            {
+                "commodity": "bulk grain",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            },
+            {
+                "commodity": "meat",
+                "major_exporters": [
+                    "Port of Brisbane"
+                ],
+                "major_importers": []
+            }
+        ],
+        "industries_affected": [],
+        "importance_score": 0,
+        "trade_role": ""
+    }
+]

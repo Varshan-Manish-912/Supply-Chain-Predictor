@@ -1,0 +1,50 @@
+{
+    "PORT::Port of Brisbane": {
+        "status": "completed"
+    },
+    "PORT::Superior Entry Lighthouse, Wisconsin Point, Superior, Wisconsin": {
+        "status": "completed"
+    },
+    "STRAIT::Strait of Hormuz": {
+        "status": "completed"
+    },
+    "PORT::Heligoland": {
+        "status": "completed"
+    },
+    "PORT::Masirah, Oman": {
+        "status": "completed"
+    },
+    "CANAL::Panama Canal": {
+        "status": "completed"
+    },
+    "PORT::Darwin": {
+        "status": "completed"
+    },
+    "PORT::Chattogram": {
+        "status": "completed"
+    },
+    "PORT::Constanta": {
+        "status": "completed"
+    },
+    "COUNTRY::Ukraine": {
+        "status": "completed"
+    },
+    "PORT::Izmail": {
+        "status": "completed"
+    },
+    "PORT::Reni": {
+        "status": "completed"
+    },
+    "PORT::Ust-Dunaysk": {
+        "status": "completed"
+    },
+    "PORT::Port of Constanta": {
+        "status": "completed"
+    },
+    "PORT; REGION::Kronstadt, Russia; Sea of Azov, Russia": {
+        "status": "completed"
+    },
+    "PORT::Kronstadt": {
+        "status": "completed"
+    }
+}

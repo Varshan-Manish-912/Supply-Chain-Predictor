@@ -1,6 +1,6 @@
 import requests
 from bs4 import BeautifulSoup
-from utils import slugify
+from trade.utils import slugify
 from ddgs import DDGS
 import os
 import json

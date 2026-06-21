@@ -218,7 +218,9 @@ Article:
                 "role": "user",
                 "content": prompt
             }
-        ]
+        ],
+        think = False,
+        format = "json"
     )
 
     text = response["message"]["content"].strip()

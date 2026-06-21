@@ -1,0 +1,342 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "tea",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "jute",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "petroleum products",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "ships",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": [
+                "Denmark",
+                "Germany",
+                "India",
+                "Kenya",
+                "Netherlands",
+                "New Zealand",
+                "the Netherlands"
+            ]
+        },
+        {
+            "commodity": "readymade garments",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "pharmaceuticals",
+            "major_exporters": [
+                "Bangladesh",
+                "Chittagong"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "agricultural products",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "leather goods",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "frozen seafood (shrimp)",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "jute products",
+            "major_exporters": [
+                "Bangladesh",
+                "Chittagong"
+            ],
+            "major_importers": [
+                "India"
+            ]
+        },
+        {
+            "commodity": "agricultural commodities",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "manufactured goods",
+            "major_exporters": [
+                "Chittagong"
+            ],
+            "major_importers": []
+        },
+        {
+            "commodity": "Cotton textiles and knitwear",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "jute and jute goods",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "fish and seafood",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "leather and leather goods",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "home textiles",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "processed food",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "India",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "plastics",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "bicycles",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "electronic and technological products",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "France",
+                "Germany",
+                "Spain",
+                "United Kingdom",
+                "United States"
+            ]
+        },
+        {
+            "commodity": "cotton",
+            "major_exporters": [
+                "India"
+            ],
+            "major_importers": [
+                "Bangladesh"
+            ]
+        },
+        {
+            "commodity": "diesel",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "used and scrap ships",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "furnace oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "palm oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "cement clinker",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "wheat",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "crude oil",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "fertiliser",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "soybean",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "hot rolled steel",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "lentils",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "iron and steel structures",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "broken or crushed stones",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "peas",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "ready-made garments",
+            "major_exporters": [
+                "Bangladesh"
+            ],
+            "major_importers": [
+                "India"
+            ]
+        },
+        {
+            "commodity": "yarn",
+            "major_exporters": [
+                "India"
+            ],
+            "major_importers": [
+                "Bangladesh"
+            ]
+        },
+        {
+            "commodity": "containers",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "bulk cargo",
+            "major_exporters": [],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [
+        "Shipbuilding",
+        "garment",
+        "jute",
+        "pharmaceutical",
+        "processed food",
+        "ready-made garments",
+        "textile"
+    ],
+    "importance_score": 0,
+    "trade_role": ""
+}

@@ -1,0 +1,27 @@
+{
+    "commodity_flows": [
+        {
+            "commodity": "iron ore",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "coal",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "grain",
+            "major_exporters": [],
+            "major_importers": []
+        },
+        {
+            "commodity": "merchandise",
+            "major_exporters": [],
+            "major_importers": []
+        }
+    ],
+    "industries_affected": [],
+    "importance_score": 0,
+    "trade_role": ""
+}

@@ -1,8 +1,0 @@
-{
-    "panama_canal": {
-        "entity_name": "Panama Canal",
-        "entity_type": "CANAL",
-        "data_path": "../data/panama_canal",
-        "risk_score": 0
-    }
-}
