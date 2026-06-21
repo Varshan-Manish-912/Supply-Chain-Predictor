@@ -372,7 +372,3 @@ This project is intended for educational and research purposes.
 ## Author
 
 **Varshan Manish**
-
-VIT Vellore
-
-B.Tech Computer Science & Engineering
